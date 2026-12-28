@@ -1,0 +1,155 @@
+<a href="#main" class="skip">Aller au contenu</a>
+<p class="notice">Maquette privée DOERZ : aucune commande réelle</p>
+<header class="head" id="head">
+  <div class="wrap head-row">
+    <a class="logo" href="#/" aria-label="Prix d'Ami CBD, accueil"><b>Prix d'Ami CBD</b><small>Logo officiel à placer ici</small></a>
+    <nav class="rail" aria-label="Navigation principale"><span id="rail"></span><a href="#boutiques">Boutiques</a><a href="#journal">Journal</a></nav>
+    <form class="search" id="search" role="search">
+      <label class="sr" for="q">Rechercher un exemple de produit, un article ou une boutique</label>
+      <input id="q" type="search" placeholder="Fleurs, Caen, étiquette…" autocomplete="off">
+      <button type="submit" aria-label="Rechercher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <div class="results" id="results" hidden></div>
+    </form>
+    <button class="cartbtn" type="button" data-cart aria-label="Panier de démonstration, vide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.200zM8.500 8V6.500a3.500 3.500 0 0 1 7 0V8"/></svg><span class="cw">Panier</span><b id="cartn" hidden></b></button>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu" hidden><div class="wrap" id="menu-in"></div></nav>
+</header>
+
+<main id="main" tabindex="-1">
+<div id="v-home">
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="hero-tex" aria-hidden="true"></div>
+  <div class="stage-clip" aria-hidden="true"><div class="stage">
+    <i class="a a-eclats" data-d="10"></i>
+    <i class="a a-splash" data-d="18"></i>
+    <i class="a a-ami" data-d="34"></i>
+    <i class="a a-fumee" data-d="48"></i>
+    <i class="a a-diamant" data-d="72"></i>
+  </div></div>
+  <div class="wrap hero-copy">
+    <h1 id="h1"><span class="t3 chrome" data-t="Le prix,">Le prix,</span> <span class="t3 rose" data-t="sans détour.">sans détour.</span></h1>
+    <p>L'univers de nos boutiques, leurs rayons et des tarifs faciles à lire.</p>
+    <div class="cta"><a class="btn" href="#/collection">Voir les rayons</a><a class="btn ghost" href="#boutiques">La boutique de Caen</a></div>
+  </div>
+  <div class="drip drip-pink" aria-hidden="true"></div>
+</section>
+
+<section class="cat" id="familles" aria-labelledby="h-fam">
+  <div class="wrap">
+    <div class="sec-top"><h2 id="h-fam">Choisissez votre rayon</h2><p>Quatre rayons d'exemple. La vraie liste est <mark>à confirmer</mark></p></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="sec-top second"><h2 id="h-cat">Un format, un prix. Tout est écrit.</h2><p>Changez de format : le prix et le prix à l'unité suivent. Produits et tarifs sont des <mark>exemples</mark></p></div>
+    <div class="cards" id="homecards"></div>
+    <p class="all"><a class="btn dark" href="#/collection">Voir les 12 exemples</a></p>
+  </div>
+</section>
+
+<section class="shop" id="boutiques" aria-labelledby="h-shop">
+  <div class="wrap shop-grid">
+    <div class="shop-copy">
+      <h2 id="h-shop">À Caen, la porte est ouverte</h2>
+      <p>Le site prolonge le magasin : même rose, même noir, même accueil. Un tournage est prévu sur place pour le montrer tel qu'il est.</p>
+      <dl><div><dt>Adresse</dt><dd><mark>à confirmer</mark></dd></div><div><dt>Horaires</dt><dd><mark>à confirmer</mark></dd></div><div><dt>Téléphone</dt><dd><mark>à confirmer</mark></dd></div><div><dt>Autres boutiques</dt><dd><mark>à confirmer</mark></dd></div></dl>
+      <button class="btn" type="button" data-info="caen">Voir la future fiche de la boutique</button>
+    </div>
+    <div class="shop-pics">
+      <figure class="p1"><div></div><figcaption>La façade, à photographier</figcaption></figure>
+      <figure class="p2"><div></div><figcaption>L'équipe, à photographier</figcaption></figure>
+      <figure class="p3"><div></div><figcaption>Le plan d'accès, à confirmer</figcaption></figure>
+      <i class="a a-sac" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<section class="uni" id="univers" aria-labelledby="h-uni">
+  <div class="wall" id="wall">
+    <div class="wall-img" role="img" aria-label="Le décor graffiti : smiley rose qui coule, main gantée pouce levé, diamant et éclats de lumière sur fond noir"></div>
+    <canvas id="spray" aria-hidden="true"></canvas>
+    <div class="wrap wall-copy">
+      <h2 id="h-uni">Notre mur a commencé en boutique</h2>
+      <p>Rose, noir, graffiti : le décor du site vient de la bannière du magasin. Il est sous la peinture. Passez la souris ou le doigt pour le faire apparaître.</p>
+      <button class="btn" type="button" id="reveal" aria-pressed="false">Découvrir tout le mur</button>
+    </div>
+  </div>
+  <div class="ami">
+    <div class="wrap ami-grid">
+      <i class="a a-ami" role="img" aria-label="L'Ami : une fleur rose à lunettes noires, éclairs fuchsia et sourire blanc"></i>
+      <div>
+        <h2>Lui, c'est L'Ami</h2>
+        <p>Lunettes noires, éclairs fuchsia, grand sourire. Il vient lui aussi de la bannière, et il vous accompagne dans le Journal et les pages boutiques.</p>
+        <p>DOERZ a repris la bannière pièce par pièce : le diamant, le smiley, la main gantée, les éclats. Chaque élément sert maintenant à raconter le site.</p>
+        <p class="stickers" aria-hidden="true"><i class="a a-diamant"></i><i class="a a-smiley"></i><i class="a a-main"></i><i class="a a-eclats"></i></p>
+        <p>L'histoire de la marque et les portraits de l'équipe sont <mark>à confirmer</mark>. Le nom « L'Ami » est provisoire.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="jour" id="journal" aria-labelledby="h-jour">
+  <div class="torn torn-in" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-top"><h2 id="h-jour">Le Journal des Amis</h2><p>La vie des boutiques et des réponses claires. Sujets d'<mark>exemple</mark>, textes à écrire et à faire relire</p></div>
+    <div class="bar">
+      <div class="chips" id="jchips" role="group" aria-label="Filtrer par thème"></div>
+      <label class="jsearch"><span class="sr">Rechercher dans le Journal</span><input type="search" id="jq" placeholder="Chercher un sujet" autocomplete="off"></label>
+    </div>
+    <p class="count" id="jcount" role="status"></p>
+    <div class="arts" id="arts"></div>
+  </div>
+</section>
+
+<section class="infos" id="infos" aria-labelledby="h-inf">
+  
+  <div class="wrap infos-grid">
+    <div><h2 id="h-inf">Bon à savoir</h2><p>Les réponses que l'on cherche avant de se déplacer, réunies au même endroit.</p><i class="a a-poignee" aria-hidden="true"></i></div>
+    <div class="faq">
+      <details open><summary>Contacter la boutique</summary><p>Téléphone, e-mail et réseaux sociaux : <mark>à confirmer</mark></p></details>
+      <details><summary>Livraison et retrait</summary><p>Zones, délais, tarifs et retrait en boutique : <mark>à confirmer</mark></p></details>
+      <details><summary>Composition et étiquetage</summary><p>Chaque fiche aura une place pour la composition, l'origine et les analyses, à partir des documents du fournisseur : <mark>à confirmer</mark></p></details>
+      <details><summary>Paiement</summary><p>Le paiement n'est pas activé sur cette maquette. Moyens de paiement : <mark>à confirmer</mark></p></details>
+      <details><summary>Site réservé aux adultes</summary><p>Le site s'adresse à un public majeur. La façon de vérifier l'âge est <mark>à confirmer</mark> avec un professionnel.</p></details>
+    </div>
+  </div>
+</section>
+</div>
+
+<div id="v-coll" hidden>
+  <div class="wrap page">
+    <nav class="crumb" aria-label="Fil d'Ariane"><a href="#/">Accueil</a><span id="c-crumb" aria-current="page">Tous les rayons</span></nav>
+    <div class="c-head"><div><h1 id="c-title" tabindex="-1">Tous les rayons</h1><p id="c-desc"></p></div><i id="c-art" aria-hidden="true"></i></div>
+    <div class="c-grid">
+      <aside class="filters" id="filters" aria-label="Filtres">
+        <div class="f-top"><h2>Filtres</h2><button type="button" id="f-close" class="lnk">Fermer</button></div>
+        <label class="f-q">Dans ce catalogue<input type="search" id="f-q" placeholder="Nom ou rayon" autocomplete="off"></label>
+        <fieldset id="f-r"><legend>Rayon</legend></fieldset>
+        <fieldset id="f-f"><legend>Format</legend></fieldset>
+        <fieldset id="f-p"><legend>Prix d'exemple</legend></fieldset>
+        <button type="button" class="btn dark f-ok" id="f-ok"></button>
+      </aside>
+      <div>
+        <div class="c-bar"><button type="button" class="btn dark" id="f-open" aria-expanded="false" aria-controls="filters">Filtrer</button><p class="count" id="count" role="status"></p><label class="sort">Trier <select id="sort"><option value="0">par rayon</option><option value="1">prix croissant</option><option value="2">prix décroissant</option><option value="3">par nom</option></select></label></div>
+        <div class="active" id="active"></div>
+        <div class="cards three" id="cards"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="v-prod" hidden><div class="wrap page" id="prod"></div></div>
+</main>
+
+<footer class="foot">
+  <div class="drip drip-pale" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="big">Prix d'Ami CBD</p>
+    <div class="foot-row">
+      <nav aria-label="Rayons"><h2>Rayons</h2><a href="#/collection?r=fleurs">Fleurs</a><a href="#/collection?r=resines">Résines</a><a href="#/collection?r=huiles">Huiles</a><a href="#/collection?r=infusions">Infusions</a></nav>
+      <nav aria-label="La marque"><h2>La marque</h2><a href="#boutiques">Boutiques</a><a href="#univers">Notre univers</a><a href="#journal">Le Journal des Amis</a></nav>
+      <nav aria-label="Aide"><h2>Aide</h2><a href="#infos">Contact et livraison</a><a href="#infos">Étiquetage et paiement</a></nav>
+      <p>Maquette conçue par DOERZ. Rien n'est vendu ni enregistré ici. Avant toute mise en ligne : vérification professionnelle des produits, de l'âge, de l'étiquetage, du paiement et des droits sur les visuels.</p>
+    </div>
+  </div>
+</footer>
+<dialog id="cart" aria-labelledby="cart-t"><button class="x" type="button" id="cart-x">Fermer</button><h2 id="cart-t">Panier de démonstration</h2><div id="cart-b"></div></dialog>
+<dialog id="dlg" aria-labelledby="dlg-t"><button class="x" type="button" id="dlg-x">Fermer</button><h2 id="dlg-t"></h2><div id="dlg-b"></div></dialog>
